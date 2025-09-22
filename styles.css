@@ -1,14 +1,24 @@
-.container {
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid {
+    width: 320px;
+    height: 320px;
     display: flex;
-    flex-wrap: wrap;    
-    width: 320px;       
-    height: 320px;    
-    border: 2px solid black;
-  }
+    flex-wrap: wrap;
+}
   
   .square {
     width: 20px;
     height: 20px;
     border: 1px solid lightgray;
-    box-sizing: border-box; 
+  }
+
+  button {
+    width: 60px;
+    height: 60px;
+    margin: 10px 0px;
   }
