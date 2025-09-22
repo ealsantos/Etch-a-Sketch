@@ -20,12 +20,8 @@ container.appendChild(resetButton);
 function newGrid(size) {
     const removeSquares = document.querySelectorAll(".square");
     removeSquares.forEach(sq => sq.remove());
-    grid.style.display = "flex";
-    grid.style.flexWrap = "wrap";
-    grid.style.width = "640px"; 
-    grid.style.height = "640px";
 
-    const squareSize = 640 / size;
+    const squareSize = 320 / size;
   
     for (let i = 0; i < size * size; i++) {
       const newSquare = document.createElement("div");
